@@ -35,4 +35,4 @@ This project is a web-based platform that connects restaurants with NGOs to redu
 - Map integration
 
 ## 👩‍💻 Author
-Gauri Bhosale# Pureplate-
+Code Squad
